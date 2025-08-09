@@ -1,0 +1,6 @@
+.DS_Store
+.env
+vanity_keys.db
+vanity_generator
+vanity_generator.o
+!vanity_generator.zig
